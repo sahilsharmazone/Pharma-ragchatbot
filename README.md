@@ -87,3 +87,12 @@ python app.py
 ## Interactive Docs
 
 Visit **http://localhost:8000/docs** for the auto-generated Swagger UI.
+
+screen shots of rag indexes and outputs:
+<img width="1270" height="872" alt="image" src="https://github.com/user-attachments/assets/38bd0c1d-c5ae-4209-87cb-c9f3a1ce2cf7" />
+<img width="1867" height="951" alt="image" src="https://github.com/user-attachments/assets/6612b55e-0449-43c2-bcea-f3734e78fb3c" />
+
+<img width="1895" height="947" alt="image" src="https://github.com/user-attachments/assets/c73fa7e2-247d-465c-88f0-732b6c4d36ea" />
+
+
+
