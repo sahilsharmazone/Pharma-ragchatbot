@@ -94,5 +94,8 @@ screen shots of rag indexes and outputs:
 
 <img width="1895" height="947" alt="image" src="https://github.com/user-attachments/assets/c73fa7e2-247d-465c-88f0-732b6c4d36ea" />
 
+<img width="1867" height="989" alt="image" src="https://github.com/user-attachments/assets/fd10d720-43d2-41fe-9bc4-30e0f133e365" />
+
+
 
 
